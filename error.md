@@ -46,3 +46,4 @@ $res = Db::connect('db_config1',true)->name('user')
 ```
 返回结果正常  
 错误原因在：动态连接数据库的`connect`方法仅对当次查询有效。  
+添加一个博客链接，有关于[动态链接数据库](https://blog.csdn.net/zhengzizhi/article/details/76685777)
